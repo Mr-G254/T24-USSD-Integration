@@ -1,5 +1,6 @@
 from fastapi import FastAPI,Form
 from fastapi.responses import PlainTextResponse
+from T24Api import T24Api
 
 
 app = FastAPI()
@@ -19,6 +20,22 @@ async def initializeUSSD(
 
     elif text == "1":
         response = "CON Enter customer id the get all accounts"
+
+    elif text.startswith("1*"):
+        print("Yeah")
+        data = text.split("*")
+        custNo = data[1]
+
+        results = T24Api.getAllCustomerAccounts(custNo)
+
+        if len(results) == 0:
+            response = f"END No accounts found for customer : {custNo}"
+
+        else:
+            response = f"CON Account(s) for Customer : {custNo}\n"
+
+            for i in range(len(results)):
+                response += f"{i + 1}. {results[i]}"
 
     else:
         response = "END Invalid input"
