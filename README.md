@@ -32,23 +32,23 @@ The domain name that I purchased was ` cloudtestderver.win `
 
 ![Domain purchase webpage](Screenshots/Domain_A.png)
 
-### 2. Setup your domain through cloudflare
+### 2. Setup your domain through Cloudflare
 If you bought your domain name from cloudflare then skip this stage but if you used a different vendor you need to transfer your domain name to cloudflare. Open [Cloudflare Dashboard](https://dash.cloudflare.com/) under the domain segment to configure.
 
 ![Domain setup](Screenshots/Domain_B.png)
 
-**3. Setup a tunnel which links domain to locally hosted API**<br>
+### 3. Setup a tunnel which links domain to locally hosted API
 On the menu select ` Networking -> Tunnels ` where you'll create a tunnel and link it to your localhost using the port used to run your middleware API
 
 ![Domain Tunnel Setup](Screenshots/Tunnel_A.png)
 
-**4. Run your local middleware API**<br>
+### 4. Run your local middleware API
 After setting up your tunnel you need to run the middleware(The code provided).
 To run the middleware you need to:
  1. Install [Python](https://www.python.org/downloads/)
  2. Install Fast API using the command: ` pip install "fastapi[standard]" `
  3. Download the files in this repository
- 4. Run the middle using the command: ` fastapi dev main.py `
+ 4. Run the middleware using the command: ` fastapi dev main.py `
 
 If your middleware runs successfully it will show an output similar to the screenshot below
 
