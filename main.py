@@ -22,23 +22,26 @@ async def initializeUSSD(
         response = "CON Enter customer id the get all accounts"
 
     elif text.startswith("1*"):
-        print("Yeah")
         data = text.split("*")
         custNo = data[1]
 
-        results = T24Api.getAllCustomerAccounts(custNo)
+        results : list[str] = T24Api.getAllCustomerAccounts(custNo) 
 
-        if len(results) == 0:
-            response = f"END No accounts found for customer : {custNo}"
+        if len(results) > 0:
+
+            if results[0] == "An error occurred":
+                response = "An error occurred"
+
+            else:
+                response = f"END Account(s) for Customer : {custNo}\n"
+
+                for i in range(len(results)):
+                    response += f"{i + 1}. {results[i]}\n"
 
         else:
-            response = f"CON Account(s) for Customer : {custNo}\n"
-
-            for i in range(len(results)):
-                response += f"{i + 1}. {results[i]}"
+            response = f"END No accounts found for customer : {custNo}"
 
     else:
         response = "END Invalid input"
 
-    print("Running")
     return response
