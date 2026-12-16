@@ -16,7 +16,7 @@ async def initializeUSSD(
     response = ""
 
     if text == "":
-        response = "CON STRAJ USSD Test Project\n 1. Get all customer accounts\n 2. Create current account"
+        response = "CON USSD Test Project\n 1. Get all customer accounts\n 2. Create current account"
 
     elif text == "1":
         response = "CON Enter customer id the get all accounts"
