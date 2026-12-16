@@ -19,7 +19,7 @@ To confirm the account Ids listed above, below is a screnshot of T24 enquiry tha
 ## Setup
 This section handles the whole project setup incase you want to replicate:
 
-## Middleware
+## Middleware setup and hosting
 The Middleware used is FastAPI and it is hosted through cloudflare tunnel. To host the middleware you need to:
  1. Purchase a domain name
  2. Setup your domain through cloudflare
@@ -53,3 +53,18 @@ To run the middleware you need to:
 If your middleware runs successfully it will show an output similar to the screenshot below
 
 ![Middleware](Screenshots/Middleware_A.png)
+
+## USSD API setup
+The USSD API provider used in this project is [Africa's Talking](https://africastalking.com/). For the USSD to work you need to select ` USSD -> Create channel ` after setting up your account.<br>
+Creating a channel lets you select the the USSD code and callback URL. **Note:** The callback url should be the domain you bought and setup when hosting the middleware.
+
+![USSD channel](Screenshots/USSD_A.png)
+
+The USSD provided is for testing purposes only and only works on simulator. Launch the simulator to test the USSD and whether the request reach you hosted middleware. 
+
+![Illustration](Screenshots/Ill_A.png)
+
+To understand how the middleware code interacts with the USSD API view the [USSD API Documentation](https://developers.africastalking.com/docs/ussd/handle_sessions)
+
+## T24 API Setup
+This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/STRAJ-Webservice-API#Workbench-Setup). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
