@@ -43,7 +43,9 @@ On the menu select ` Networking -> Tunnels ` where you'll create a tunnel and li
 ![Domain Tunnel Setup](Screenshots/Tunnel_A.png)
 
 ### 4. Run your local middleware API
-After setting up your tunnel you need to run the middleware(The code provided).
+After setting up your tunnel you need to run the middleware(The code provided).<br>
+**Note:** Before running your middleware open the ` T24Api.py ` file and confirm that the ` baseURL ` is configured right for your T24 environment and also run T24.
+
 To run the middleware you need to:
  1. Install [Python](https://www.python.org/downloads/)
  2. Install Fast API using the command: ` pip install "fastapi[standard]" `
@@ -58,13 +60,13 @@ If your middleware runs successfully it will show an output similar to the scree
 The USSD API provider used in this project is [Africa's Talking](https://africastalking.com/). For the USSD to work you need to select ` USSD -> Create channel ` after setting up your account.<br>
 Creating a channel lets you select the the USSD code and callback URL. **Note:** The callback url should be the domain you bought and setup when hosting the middleware.
 
-![USSD channel](Screenshots/USSD_A.png)
+<img at="USSD channel" src="Screenshots/USSD_A.png" height="500">
 
 The USSD provided is for testing purposes only and only works on simulator. Launch the simulator to test the USSD and whether the request reach you hosted middleware. 
 
-![Illustration](Screenshots/Ill_A.png)
+<img at="USSD Simulator" src="Screenshots/Ill_A.png" height="500">
 
 To understand how the middleware code interacts with the USSD API view the [USSD API Documentation](https://developers.africastalking.com/docs/ussd/handle_sessions)
 
 ## T24 API Setup
-This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/STRAJ-Webservice-API#Workbench-Setup). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
+This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/STRAJ-Webservice-API). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
