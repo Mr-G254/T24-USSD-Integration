@@ -57,7 +57,7 @@ If your middleware runs successfully it will show an output similar to the scree
 ![Middleware](Screenshots/Middleware_A.png)
 
 ## USSD API setup
-The USSD API provider used in this project is [Africa's Talking](https://africastalking.com/). For the USSD to work you need to select ` USSD -> Create channel ` after setting up your account.<br>
+The USSD API provider used in this project is [Africa's Talking](https://africastalking.com/).<br> For the USSD to work you need to select ` USSD -> Create channel ` after setting up your account.<br>
 Creating a channel lets you select the the USSD code and callback URL. **Note:** The callback url should be the domain you bought and setup when hosting the middleware.
 
 <img at="USSD channel" src="Screenshots/USSD_A.png" height="400">
@@ -69,4 +69,4 @@ The USSD provided is for testing purposes only and only works on simulator. Laun
 To understand how the middleware code interacts with the USSD API view the [USSD API Documentation](https://developers.africastalking.com/docs/ussd/handle_sessions)
 
 ## T24 API Setup
-This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/STRAJ-Webservice-API). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
+This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/T24-Webservice-API). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
