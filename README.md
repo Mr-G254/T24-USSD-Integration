@@ -58,7 +58,9 @@ If your middleware runs successfully it will show an output similar to the scree
 
 ## USSD API setup
 The USSD API provider used in this project is [Africa's Talking](https://africastalking.com/).<br> For the USSD to work you need to select ` USSD -> Create channel ` after setting up your account.<br>
-Creating a channel lets you select the the USSD code and callback URL. **Note:** The callback url should be the domain you bought and setup when hosting the middleware.
+Creating a channel lets you select the the USSD code and callback URL.<br>
+
+**Note:** The callback url should be the domain you bought and setup when hosting the middleware.
 
 <img at="USSD channel" src="Screenshots/USSD_A.png" height="400">
 
