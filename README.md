@@ -64,7 +64,7 @@ Creating a channel lets you select the the USSD code and callback URL.<br>
 
 <img at="USSD channel" src="Screenshots/USSD_A.png" height="400">
 
-The USSD provided is for testing purposes only and only works on simulator. Launch the simulator to test the USSD and whether the request reach you hosted middleware. 
+The USSD provided is for testing purposes only and only works on simulator. Launch the simulator to test the USSD and whether the request reach you hosted middleware. The USSD dialed in the emulator is the exact same we selected when creating the channel above.
 
 <img at="USSD Simulator" src="Screenshots/Ill_A.png" height="400">
 
