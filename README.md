@@ -79,9 +79,9 @@ I ran T24 on a windows virtual machine in order to seperate the environments. Fo
 ### 1. Netwotk adapter configuration
 The network adapter configuration I chose was Host-only which sets up a private network between the virtual machine and the host machine.
 
-** Advantage of Host-only configuration: ** The virtual machine retains one IP adresses which doesnot change even when the virtual machine is restarted. This is because it does not get its IP address from the router DNS.
+**Advantage of Host-only configuration:** The virtual machine retains one IP adresses which doesnot change even when the virtual machine is restarted. This is because it does not get its IP address from the router DNS.
 
-** Disadvantage of Host-only configuration: ** Under this configuration the virtaul machine cannot access the internet.
+**Disadvantage of Host-only configuration:** Under this configuration the virtaul machine cannot access the internet.
 
 ![Network Adapter configuration](Screenshots/Network.png)
 
@@ -96,7 +96,7 @@ For T24 to be accessible by other devices within the same network, one needs to 
 | :---: | :---: | :---: |
 | ![Step D](Screenshots/Firewall_D.png) | ![Step E](Screenshots/Firewall_E.png) | ![Step F](Screenshots/Firewall_F.png) |
 
-** NOTE: **
--> The port selected in step B should be similar to the port on which T24 is running
--> Bind your localhost to your device IP when running T24 ny using the command ` standalone.bat -c standalone-full.xml -b 0.0.0.0 ` 
+**NOTE:** <br>
+-> The port selected in step B should be similar to the port on which T24 is running <br>
+-> Bind your localhost to your device IP when running T24 ny using the command ` standalone.bat -c standalone-full.xml -b 0.0.0.0 ` <br>
 This makes it possible to access the T24 from a different external device by using the T24 running device IP and port in the format: ` <Device IP>:<Port> `
