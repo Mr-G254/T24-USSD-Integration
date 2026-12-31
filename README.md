@@ -72,3 +72,31 @@ To understand how the middleware code interacts with the USSD API view the [USSD
 
 ## T24 API Setup
 This project uses a simple Enquiry API which had already been setup in a previous [Webservice API project](https://github.com/Mr-G254/T24-Webservice-API). Click on the link and Navigate to the **` T24 Enquiry  and version setup `** only view the **` Customer Accounts Enquiry API `** and also checkout the **` Workbench API Setup `**
+
+## Virtual Machine setup and Firewall configuration
+I ran T24 on a windows virtual machine in order to seperate the environments. For T24(running on virtual machine) to be accesible by the middleware(running on the host machine) the following configurations had to br done: 
+
+### 1. Netwotk adapter configuration
+The network adapter configuration I chose was Host-only which sets up a private network between the virtual machine and the host machine.
+
+** Advantage of Host-only configuration: ** The virtual machine retains one IP adresses which doesnot change even when the virtual machine is restarted. This is because it does not get its IP address from the router DNS.
+
+** Disadvantage of Host-only configuration: ** Under this configuration the virtaul machine cannot access the internet.
+
+![Network Adapter configuration](Screenshots/Network.png)
+
+### 2. Firewall configuration (Inbound connection setup)
+For T24 to be accessible by other devices within the same network, one needs to setup the firewall and create an inbound connection rule. Below is an illustration: 
+
+| Step A | Step B | Step C |
+| :---: | :---: | :---: |
+| ![Step A](Screenshots/Firewall_A.png) | ![Step B](Screenshots/Firewall_B.png) | ![Step C](Screenshots/Firewall_C.png) |
+
+| Step D | Step E | Step F |
+| :---: | :---: | :---: |
+| ![Step D](Screenshots/Firewall_D.png) | ![Step E](Screenshots/Firewall_E.png) | ![Step F](Screenshots/Firewall_F.png) |
+
+** NOTE: **
+-> The port selected in step B should be similar to the port on which T24 is running
+-> Bind your localhost to your device IP when running T24 ny using the command ` standalone.bat -c standalone-full.xml -b 0.0.0.0 ` 
+This makes it possible to access the T24 from a different external device by using the T24 running device IP and port in the format: ` <Device IP>:<Port> `
