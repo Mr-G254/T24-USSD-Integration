@@ -99,6 +99,7 @@ For T24 to be accessible by other devices within the same network, one needs to 
 **NOTE:** <br>
 -> The port selected in step B should be similar to the port on which T24 is running <br>
 -> Bind your localhost to your device IP when running T24 ny using the command: <br> 
-```standalone.bat -c standalone-full.xml -b 0.0.0.0 
+```
+standalone.bat -c standalone-full.xml -b 0.0.0.0 
 ```
 This makes it possible to access the T24 from a different external device by using the T24 running device IP and port in the format: ` <Device IP>:<Port> `
